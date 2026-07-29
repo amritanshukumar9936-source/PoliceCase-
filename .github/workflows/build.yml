@@ -17,6 +17,7 @@ jobs:
         sudo apt update
         sudo apt install -y openjdk-17-jdk git unzip build-essential libssl-dev libffi-dev
         pip install --upgrade buildozer cython
+        buildozer android update sdk --accept-license
 
     - name: Build APK
       run: |
